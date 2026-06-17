@@ -1,0 +1,87 @@
+.carcas {
+    display: flex;
+    padding: 75px 0px;
+    padding-top: 135px;
+    position: relative;
+    background: black;
+    min-height: 100vh;
+}
+
+form {
+    position: fixed;
+    top: 35px;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 987 !important;
+
+    input {
+        display: none;
+    }
+
+    label {
+        background: #023402;
+        color: white;
+        font-size: 30px;
+        padding: 12px 35px;
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        text-shadow: 0 0 2px tan, 0 0 2px tan, 0 0 2px tan;
+        box-shadow: 0 0 7px #0db90d, 0 0 7px #0db90d, 0 0 7px #0db90d;
+        border-radius: 5px;
+        cursor: pointer;
+        animation: for_effect 4s linear infinite;
+    }
+}
+
+@keyframes for_effect {
+    50% {
+        background: #024302;
+    }   
+}
+
+/* section */
+
+.carcas {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+}
+
+.section {
+    width: 1440px;
+    margin-top: 50px;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 35px;
+}
+
+.section > .detal {
+    padding: 25px;
+    border: 1px inset gray;
+    border-radius: 15px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column-reverse;
+    gap: 15px;
+
+    div > div > img {
+        width: 100%;
+        height: 300px;
+        object-fit: contain;
+        border-radius: 15px;
+    }
+
+    button {
+        align-self: flex-end;
+        background: transparent;
+        cursor: pointer;
+
+        svg {
+            color: red;
+            filter: drop-shadow(0 0 8px red);
+            font-size: 25px;
+        }
+    }
+}
+
+
