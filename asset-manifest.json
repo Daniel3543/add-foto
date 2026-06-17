@@ -1,0 +1,14 @@
+{
+  "files": {
+    "main.css": "/add-foto.git/static/css/main.669d6468.css",
+    "main.js": "/add-foto.git/static/js/main.bc0f1cd6.js",
+    "static/media/1.jpg": "/add-foto.git/static/media/1.f37f2419f94d444e0c90.jpg",
+    "index.html": "/add-foto.git/index.html",
+    "main.669d6468.css.map": "/add-foto.git/static/css/main.669d6468.css.map",
+    "main.bc0f1cd6.js.map": "/add-foto.git/static/js/main.bc0f1cd6.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.669d6468.css",
+    "static/js/main.bc0f1cd6.js"
+  ]
+}
